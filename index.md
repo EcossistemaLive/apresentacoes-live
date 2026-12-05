@@ -1,13 +1,12 @@
-# Apresentações — Ecossistema Live
+# Apresentações — Tektron
 
-Índice oficial das apresentações executivas, técnicas e panoramas gerais do Ecossistema Live.
+> Lista das apresentações HTML publicadas (GitHub Pages). Ordem cronológica reversa.
 
-| Data | Título | Arquivo Local | Link / Visualização |
-|---|---|---|---|
-| 2026-10-01 | **Relatório Executivo — Prospecção Operação e Dados** | `index_2026-10-01_relatorio-prospeccao.html` | [Online GitHub Pages](https://ecossistemalive.github.io/apresentacoes-live/index_2026-10-01_relatorio-prospeccao.html) · [Local](./index_2026-10-01_relatorio-prospeccao.html) |
-| 2026-09-09 | **Live Estratégia OS — Planejamento Estratégico com IA** | `apresentacao-live-estrategia-os.html` | [Online GitHub Pages](https://ecossistemalive.github.io/live-estrategia-os/) · [Local](./apresentacao-live-estrategia-os.html) |
-| 2026-09-09 | **Panorama Geral da Operação & Engenharia de IA** (Live V6.0) | `apresentacao-panorama-geral.html` | [Acessar Apresentação](./apresentacao-panorama-geral.html) |
-| 2026-09-08 | Apresentação Técnica e Pedagógica — Sistema Themis & Agentes | `apresentacao-agentes.html` | [Acessar Apresentação](./apresentacao-agentes.html) |
-| 2026-09-02 | Apresentação Executiva — Ecossistema Live & Nirvana-OS | `apresentacao-executiva-ecossistema-live.html` | [Acessar Apresentação](./apresentacao-executiva-ecossistema-live.html) |
-| 2026-08-25 | Catálogo Oficial de Soluções & Produtos Modulares | `catalogo-produtos.html` | [Acessar Catálogo](./catalogo-produtos.html) |
-| 2026-08-20 | Portal Central de Apresentações (Index) | `index.html` | [Acessar Hub](./index.html) |
+| Data | Título | Link |
+|---|---|---|
+| 04/12/2026 | Relatório Executivo Tektron — Conquistas e Implementações 2026 | [Ver Online (GitHub Pages)](https://ecossistemalive.github.io/apresentacoes-live/index_2026-12-04_tek-tron-relatorio-executivo.html) |
+| 19/11/2026 | Preparação para Auditoria ISO 9001 & Rastreabilidade de Registros | [Ver Online (GitHub Pages)](https://ecossistemalive.github.io/apresentacoes-live/index_2026-11-19_auditoria-iso-rastreabilidade.html) |
+| 31/10/2026 | Relatório de Desenvolvimento do Sistema & Ecossistema Web | [Ver Online (GitHub Pages)](https://ecossistemalive.github.io/apresentacoes-live/index_2026-10-31_desenvolvimento-app-controle-geral.html) |
+| 28/10/2026 | Gestão de Prestadores Quarteirizados & Reunião Gildasio | [Ver Online (GitHub Pages)](https://ecossistemalive.github.io/apresentacoes-live/index_2026-10-28_reuniao-gildasio.html) |
+| 15/10/2026 | Diagnóstico Estratégico & Governança de Quarteirizados | [Ver Online (GitHub Pages)](https://ecossistemalive.github.io/apresentacoes-live/diagnostico-estrategico-tektron.html) |
+
